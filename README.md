@@ -34,3 +34,7 @@ Developed and tested using Wokwi Arduino Simulator.
 
 ## Author
 Soham Mane
+
+## Circuit Diagram
+
+![Automatic Water Tank Controller Circuit](circuit.png.jpeg)
