@@ -38,3 +38,7 @@ Soham Mane
 ## Circuit Diagram
 
 ![Automatic Water Tank Controller Circuit](circuit.png.jpeg)
+
+## Simulation Link
+
+[Open Project in Wokwi](https://wokwi.com/projects/483864947007640577)
