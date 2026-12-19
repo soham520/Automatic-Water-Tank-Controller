@@ -42,3 +42,6 @@ Soham Mane
 ## Simulation Link
 
 [Open Project in Wokwi](https://wokwi.com/projects/483864947007640577)
+
+## Internship Details
+Intern ID: CIS1273
